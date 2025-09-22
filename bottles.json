@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "brand": "HydroMate",
+    "model": "PureFlow 750",
+    "capacity_ml": 750,
+    "material": "stainless steel",
+    "insulated": true,
+    "color": "matte blue",
+    "weight_g": 340,
+    "price_usd": 29.99,
+    "inStock": true,
+    "rating": 4.6,
+    "image": "https://picsum.photos/id/1011/300/300"
+  },
+  {
+    "id": 2,
+    "brand": "AquaLite",
+    "model": "Everyday 500",
+    "capacity_ml": 500,
+    "material": "BPA-free plastic",
+    "insulated": false,
+    "color": "clear",
+    "weight_g": 120,
+    "price_usd": 9.5,
+    "inStock": true,
+    "rating": 4.1,
+    "image": "https://picsum.photos/id/1012/300/300"
+  },
+  {
+    "id": 3,
+    "brand": "ThermoSip",
+    "model": "ArcticPro 1000",
+    "capacity_ml": 1000,
+    "material": "double-wall stainless steel",
+    "insulated": true,
+    "color": "graphite",
+    "weight_g": 470,
+    "price_usd": 39.0,
+    "inStock": false,
+    "rating": 4.8,
+    "image": "https://picsum.photos/id/1013/300/300"
+  },
+  {
+    "id": 4,
+    "brand": "EcoSip",
+    "model": "GlassGuard 600",
+    "capacity_ml": 600,
+    "material": "tempered glass (silicone sleeve)",
+    "insulated": false,
+    "color": "rose",
+    "weight_g": 380,
+    "price_usd": 24.0,
+    "inStock": true,
+    "rating": 4.3,
+    "image": "https://picsum.photos/id/1014/300/300"
+  },
+  {
+    "id": 5,
+    "brand": "TrailBuddy",
+    "model": "HikeMate 850",
+    "capacity_ml": 850,
+    "material": "aluminum",
+    "insulated": false,
+    "color": "olive green",
+    "weight_g": 260,
+    "price_usd": 18.75,
+    "inStock": true,
+    "rating": 4.2,
+    "image": "https://picsum.photos/id/1015/300/300"
+  }
+]
